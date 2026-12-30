@@ -1,0 +1,15 @@
+*.o
+wlobj/
+xobj/
+config.h
+upgrade.inc
+underterm
+underterm-x11
+tests/bin/
+android/obj/
+android/out/
+packaging/alpine/out/
+packaging/alpine/src/
+packaging/alpine/pkg/
+android/app/src/main/jniLibs/
+android/shell/target/
